@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curio Cart — Premium Accessories, Lamps, Perfumes & Beauty</title>
+  <meta name="description" content="Curio Cart — Discover premium accessories, designer lamps, luxury perfumes, and beauty products. Shop with bKash, Nagad, or Card. Free shipping over ৳5,000.">
+  <meta name="keywords" content="accessories, lamps, perfumes, beauty products, luxury, online shop, Bangladesh, bKash, Nagad">
+  <meta name="author" content="Curio Cart">
+  <meta name="theme-color" content="#08080f">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="assets/images/logo.webp" alt="Curio Cart Logo" width="192" height="192" decoding="async">
+        <span>Curio Cart</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="nav-cart" id="cart-icon" title="Shopping Cart" aria-label="Open shopping cart">
+          🛒
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button type="button" class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-canvas"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span>
+        Premium Collection 2026
+      </div>
+      <h1>
+        Discover the <br><span class="text-gradient">Art of Luxury</span>
+      </h1>
+      <p class="hero-tagline">
+        Curated accessories, elegant lamps, captivating perfumes, and premium beauty essentials — all in one extraordinary destination.
+      </p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary btn-lg">Explore Collection</a>
+        <a href="#categories" class="btn btn-secondary btn-lg">View Categories</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories-section section" id="categories">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">Collections</span>
+        <h2>Browse by <span class="text-gradient">Category</span></h2>
+        <p>Explore our carefully curated collections, each designed to elevate your lifestyle</p>
+      </div>
+
+      <div class="categories-scroll">
+        <div class="category-card animate-on-scroll" data-category="accessories">
+          <div class="category-icon">💎</div>
+          <h3>Accessories</h3>
+          <p>Jewelry, watches & more</p>
+        </div>
+        <div class="category-card animate-on-scroll" data-category="lamps">
+          <div class="category-icon">💡</div>
+          <h3>Lamps</h3>
+          <p>Illuminate your space</p>
+        </div>
+        <div class="category-card animate-on-scroll" data-category="perfumes">
+          <div class="category-icon">🌸</div>
+          <h3>Perfumes</h3>
+          <p>Signature fragrances</p>
+        </div>
+        <div class="category-card animate-on-scroll" data-category="beauty">
+          <div class="category-icon">✨</div>
+          <h3>Beauty</h3>
+          <p>Skincare & cosmetics</p>
+        </div>
+        <div class="category-card coming-soon animate-on-scroll" data-category="clothes">
+          <div class="category-icon" style="background: var(--gradient-violet);">👗</div>
+          <h3>Clothes</h3>
+          <p>Launching soon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="featured-section section" id="featured">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">Hand-Picked</span>
+        <h2>Featured <span class="text-gradient">Products</span></h2>
+        <p>Our most popular and trending items, chosen for exceptional quality and style</p>
+      </div>
+
+      <div class="featured-grid" id="featured-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ALL PRODUCTS ===== -->
+  <section class="products-section section" id="products">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">Our Store</span>
+        <h2>All <span class="text-gradient">Products</span></h2>
+        <p>Browse our complete collection of luxury products</p>
+      </div>
+
+      <div class="product-filters animate-on-scroll">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="accessories">Accessories</button>
+          <button class="filter-btn" data-category="lamps">Lamps</button>
+          <button class="filter-btn" data-category="perfumes">Perfumes</button>
+          <button class="filter-btn" data-category="beauty">Beauty</button>
+        </div>
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" class="search-input" placeholder="Search products..." id="search-input" aria-label="Search products">
+        </div>
+        <select class="sort-select" id="sort-select" aria-label="Sort products">
+          <option value="newest">Newest First</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content animate-on-scroll">
+          <span class="section-label">Our Story</span>
+          <h2>Why Choose <span class="text-gradient">Curio Cart</span>?</h2>
+          <p>
+            At Curio Cart, we believe every product should tell a story. We curate the finest accessories, lamps, perfumes, and beauty products from around the world, bringing luxury within reach.
+          </p>
+          <p>
+            Each item in our collection is hand-selected for its exceptional quality, unique design, and ability to elevate your everyday experience. From the shimmer of our jewelry to the glow of our lamps — every detail matters.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item animate-on-scroll">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Products</div>
+            </div>
+            <div class="stat-item animate-on-scroll">
+              <div class="stat-number">10K+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item animate-on-scroll">
+              <div class="stat-number">4.9</div>
+              <div class="stat-label">Avg Rating</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual animate-on-scroll">
+          <div class="about-decorative"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <img src="assets/images/logo.webp" alt="Curio Cart" width="192" height="192" decoding="async" style="height:36px">
+            <span>Curio Cart</span>
+          </a>
+          <p>Your destination for premium accessories, lamps, perfumes, and beauty products. Elevate your lifestyle with curated luxury.</p>
+          <div class="footer-social">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#products">Shop</a>
+          <a href="#categories">Categories</a>
+          <a href="#about">About Us</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help & Support</h4>
+          <a href="#">Shipping Info</a>
+          <a href="#">Return Policy</a>
+          <a href="#">FAQs</a>
+          <a href="#">Track Order</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Stay Updated</h4>
+          <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:8px;">Subscribe for exclusive offers and new arrivals</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); window.cart && window.cart.showToast('Subscribed successfully!', 'success'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Curio Cart. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>🛒 Shopping Cart <span class="cart-count">(0 items)</span></h3>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty">
+        <div class="empty-icon">🛒</div>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <div class="cart-summary" id="cart-summary" style="display:none;"></div>
+  </aside>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="checkout-modal" id="checkout-modal">
+    <div class="checkout-container">
+      <button class="checkout-close" id="checkout-close" aria-label="Close checkout">✕</button>
+
+      <div class="checkout-steps">
+        <div class="step active">
+          <div class="step-number">1</div>
+          <span class="step-label">Shipping</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <span class="step-label">Payment</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <span class="step-label">Confirm</span>
+        </div>
+      </div>
+
+      <div class="checkout-body" id="checkout-body">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/three-scene.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" async data-threejs></script>
+
+</body>
+</html>
